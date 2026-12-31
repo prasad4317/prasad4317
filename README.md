@@ -131,15 +131,11 @@ I'm a Cloud Infrastructure Specialist with 3 years of hands-on experience in man
 
 ---
 
-## 📊 GitHub Statistics
+📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=prasad4317&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasad4317&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" />
-
-<img src="https://streak-stats.demolab.com/?user=prasad4317&theme=tokyonight&hide_border=true" height="180" />
+<img src="https://streak-stats.demolab.com/?user=prasad4317&theme=tokyonight&hide_border=true" height="180"/>
 
 </div>
 
