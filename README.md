@@ -147,9 +147,17 @@ I'm a Cloud Infrastructure Specialist with 3 years of hands-on experience in man
 
 ## 📫 Connect With Me
 
-- **GitHub:** [github.com/prasad4317](https://github.com/prasad4317)
-- **LinkedIn:** [Add your LinkedIn profile URL]
-- **Email:** [Add your professional email address]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prasad-patil-p4317)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prasad4317)
+
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prasadpatil8860@gmail.com)
+
+**Email:** prasadpatil8860@gmail.com
+
+**LinkedIn:** [linkedin.com/in/prasad-patil-p4317](https://www.linkedin.com/in/prasad-patil-p4317)
+
+**GitHub:** [github.com/prasad4317](https://github.com/prasad4317)
 
 ---
 
