@@ -1,53 +1,67 @@
 # 👋 Hi, I'm Prasad Patil!
 
-**Azure Cloud Engineer | Cloud Infrastructure | Governance | Networking | Automation | AI**
+**Azure & AWS Cloud Engineer | Cloud Infrastructure | Governance | Networking | Automation | DevOps**
 
-I'm an Azure Cloud Engineer with 3 years of hands-on experience in managing, securing, automating, and optimizing cloud infrastructure.
+I'm a Cloud Infrastructure Specialist with 3 years of hands-on experience in managing, securing, automating, and optimizing cloud environments across Azure, with practical project experience building solutions on AWS.
 
 ---
 
 ## 🚀 About Me
 
-- ☁️ Working as a **Cloud Infrastructure Specialist at Synergetics Cloud Consulting**
-- 💼 Experienced in Azure infrastructure administration and multi-tenant cloud operations.
-- 🔐 Passionate about Azure Governance, RBAC, Microsoft Entra ID, Security and Compliance.
-- ⚙️ Automating cloud infrastructure using **Terraform and Azure PowerShell**.
-- 📊 Experienced in Azure Monitor, Log Analytics, KQL and Azure Update Manager.
-- 🚀 Working with Azure DevOps, GitHub Actions and CI/CD automation.
-- 🤖 Exploring AI-driven cloud operations, AIOps and intelligent cost optimization.
-- 🌱 Continuously learning Cloud Automation, DevOps and Generative AI.
+- ☁️ Working as a **Cloud Infrastructure Specialist at Synergetics Cloud Consulting**.
+- 💼 Experienced in Azure infrastructure administration, governance, security, and multi-tenant cloud operations.
+- 🔐 Focused on cloud security, IAM/RBAC, Microsoft Entra ID, networking, monitoring, and compliance.
+- ⚙️ Automating infrastructure and operational tasks using **Terraform, PowerShell, and Python**.
+- 📊 Experienced with Azure Monitor, Log Analytics, KQL, and Azure Update Manager.
+- 🚀 Working with Azure DevOps, GitHub Actions, and CI/CD automation.
+- ☁️ Building hands-on AWS projects using VPC, EC2, S3, IAM, Lambda, API Gateway, RDS, and related services.
+- 🌱 Continuously developing skills in **AWS, Cloud Automation, DevOps, and Generative AI**.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### ☁️ Cloud & Infrastructure
+### ☁️ Cloud Platforms
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Virtual Machines](https://img.shields.io/badge/Azure_Virtual_Machines-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AKS](https://img.shields.io/badge/Azure_Kubernetes_Service-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Storage](https://img.shields.io/badge/Azure_Storage-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Amazon Web Services](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-### ⚙️ Infrastructure as Code & Automation
+### 🟠 AWS Services
+
+![Amazon VPC](https://img.shields.io/badge/Amazon_VPC-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
+![API Gateway](https://img.shields.io/badge/API_Gateway-FF4F8B?style=for-the-badge&logo=amazonapigateway&logoColor=white)
+![RDS](https://img.shields.io/badge/Amazon_RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white)
+![IAM](https://img.shields.io/badge/AWS_IAM-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Cognito](https://img.shields.io/badge/Amazon_Cognito-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white)
+![SQS](https://img.shields.io/badge/Amazon_SQS-FF4F8B?style=for-the-badge&logo=amazonaws&logoColor=white)
+![CloudFront](https://img.shields.io/badge/Amazon_CloudFront-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Secrets Manager](https://img.shields.io/badge/Secrets_Manager-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Systems Manager](https://img.shields.io/badge/AWS_Systems_Manager-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Application Load Balancer](https://img.shields.io/badge/Application_Load_Balancer-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+### 🔵 Azure Cloud & Infrastructure
+
+![Azure Virtual Machines](https://img.shields.io/badge/Azure_Virtual_Machines-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure Storage](https://img.shields.io/badge/Azure_Storage-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Log Analytics](https://img.shields.io/badge/Log_Analytics-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+
+### ⚙️ Infrastructure as Code, Automation & Development
 
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-
-### 🔐 Governance, Security & Monitoring
-
-![Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Log Analytics](https://img.shields.io/badge/Log_Analytics-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![KQL](https://img.shields.io/badge/KQL-512BD4?style=for-the-badge&logo=microsoft&logoColor=white)
-
-### 🔄 DevOps & Tools
-
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
@@ -64,45 +78,51 @@ I'm an Azure Cloud Engineer with 3 years of hands-on experience in managing, sec
 
 ## 📂 Featured Projects
 
-### 🤖 1. AIOps Predictive Monitoring
+### ☁️ 1. AWS Invoice Management & Approval Platform
 
-[View Repository](https://github.com/prasad4317/aiops-predictive-monitoring)
+[**View Repository**](https://github.com/prasad4317/Aws-Invoice-Management-Platform)
 
-- Developed four predictive models for Azure App Service, Storage, VM Compute and VM Network.
-- Validated models against 9,693+ production events.
-- Integrated Azure Monitor, Log Analytics and Azure Machine Learning.
-- Designed Teams-based alerting, approval and automated remediation workflows.
-- **Technologies:** Azure Machine Learning, Azure Monitor, Azure Functions, Automation Runbooks.
+- Built an AWS-based invoice management application with employee and manager workflows.
+- Implemented PDF invoice uploads to Amazon S3 using pre-signed URLs.
+- Used S3 events, AWS Lambda, and Amazon SQS for event-driven invoice processing.
+- Stored invoice details and approval history in Amazon RDS for MySQL.
+- Implemented authentication with Amazon Cognito and manager-only approval/rejection actions.
+- **Technologies:** AWS Lambda, Amazon S3, CloudFront, API Gateway, Cognito, SQS, RDS MySQL, VPC, IAM, Secrets Manager, Python.
+- **Region:** AWS Asia Pacific (Mumbai) - `ap-south-1`.
 
-### 💰 2. AI Cloud Cost Detective
+### 🏗️ 2. AWS Enterprise Three-Tier Application
 
-- Developed an Azure cost optimization scanner using Power Platform and Azure OpenAI.
-- Integrated Azure Resource Graph and Cost Management APIs.
-- Implemented API-level RBAC enforcement.
-- Completed Resource Group scans in under 60 seconds.
-- **Technologies:** Azure OpenAI, Power Platform, Resource Graph, Cost Management APIs.
+[**View Repository**](https://github.com/prasad4317/Aws-Enterprise-Three-Tier-Application)
+
+- Designed and deployed an enterprise-style three-tier web application on AWS.
+- Configured a VPC with public and private subnets and an internet-facing Application Load Balancer.
+- Deployed a Python Flask application on two Ubuntu EC2 instances in private application subnets.
+- Integrated Amazon RDS for MySQL in private database subnets.
+- Validated load balancing, application availability, and database connectivity.
+- **Technologies:** Amazon VPC, EC2, Application Load Balancer, RDS MySQL, Ubuntu, Python, Flask, Apache, AWS Systems Manager.
+- **Region:** AWS Asia Pacific (Mumbai) - `ap-south-1`.
 
 ### 📊 3. Log File Analyzer
 
-[View Repository](https://github.com/prasad4317/log_analyzer_prj)
+[**View Repository**](https://github.com/prasad4317/log_analyzer_prj)
 
 - Developed a Python-based log analysis tool.
-- Identifies INFO, WARNING and ERROR entries.
+- Identifies INFO, WARNING, and ERROR entries.
 - Generates automated log summary reports.
 - **Technologies:** Python, File Handling, Object-Oriented Programming.
 
 ### 🖥️ 4. System Health Monitor
 
-[View Repository](https://github.com/prasad4317/system-health-monitor)
+[**View Repository**](https://github.com/prasad4317/system-health-monitor)
 
-- Monitors system health, disk utilization and memory.
+- Monitors system health, disk utilization, and memory.
 - Tracks running processes.
 - Automates directory backups.
 - **Technologies:** Bash, Linux, Shell Scripting.
 
 ### 🚀 5. DevOps Calculator
 
-[View Repository](https://github.com/prasad4317/Modern-UI-Calculator)
+[**View Repository**](https://github.com/prasad4317/Modern-UI-Calculator)
 
 - Developed a web-based calculator using Flask and Python.
 - Implemented automated testing using pytest.
@@ -125,35 +145,12 @@ I'm an Azure Cloud Engineer with 3 years of hands-on experience in managing, sec
 
 ---
 
-## 🎯 Current Focus
+## 📫 Connect With Me
 
-- ☁️ Advanced Azure Infrastructure and Cloud Governance.
-- ⚙️ Terraform Infrastructure Automation.
-- 🔄 Azure DevOps and GitHub Actions CI/CD.
-- 🤖 AIOps and AI-powered Cloud Operations.
-- 🔐 Cloud Security, Monitoring and Compliance.
-- 🚀 Building scalable and production-ready cloud solutions.
+- **GitHub:** [github.com/prasad4317](https://github.com/prasad4317)
+- **LinkedIn:** [Add your LinkedIn profile URL]
+- **Email:** [Add your professional email address]
 
 ---
 
-## 📫 Let's Connect!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prasad-patil-p4317)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prasad4317)
-
-**Email:** prasadpatil8860@gmail.com
-
-**Location:** India
-
----
-
-<div align="center">
-
-![Visitor Count](https://komarev.com/ghpvc/?username=prasad4317&color=0078D4&style=flat)
-
-**Thanks for visiting my GitHub profile!**
-
-*Explore my repositories and feel free to connect for collaboration.*
-
-</div>
+*Building secure, scalable, and automated cloud solutions across Azure and AWS.*
